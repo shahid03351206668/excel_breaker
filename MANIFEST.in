@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include excel_breaker *.css
+recursive-include excel_breaker *.csv
+recursive-include excel_breaker *.html
+recursive-include excel_breaker *.ico
+recursive-include excel_breaker *.js
+recursive-include excel_breaker *.json
+recursive-include excel_breaker *.md
+recursive-include excel_breaker *.png
+recursive-include excel_breaker *.py
+recursive-include excel_breaker *.svg
+recursive-include excel_breaker *.txt
+recursive-exclude excel_breaker *.pyc
